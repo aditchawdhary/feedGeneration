@@ -1,0 +1,7 @@
+[project]
+name = "feed-generation-service"
+version = "0.1.0"
+dependencies = [
+    "boto3>=1.40.59",
+    "sqlalchemy>=2.0.44",
+]
